@@ -7,8 +7,13 @@ let maxNumber = 100;
 let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
 console.log(secretNumber) //checking that this works
 
-//add input from user with a submit button
-
-
 //connect button with eventlistener onClick
 //add a function that checks for guessed number and display whether the answer is higher, lower, or correct
+function verifyGuess(guess, secret) {
+    if (guess < secret) {
+        return "The secret number is higher!"}
+    else if (guess > secret) {
+        return "The secret number is lower!"}
+    else { return "Correct!"}
+}
+console.log(verifyGuess(5, secretNumber)); //checking that this works
