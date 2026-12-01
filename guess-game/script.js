@@ -7,7 +7,6 @@ let maxNumber = 100;
 let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
 console.log(secretNumber) //checking that this works
 
-//connect button with eventlistener onClick
 //add a function that checks for guessed number and display whether the answer is higher, lower, or correct
 function verifyGuess(guess, secret) {
     if (guess < secret) {
@@ -16,4 +15,16 @@ function verifyGuess(guess, secret) {
         return "The secret number is lower!"}
     else { return "Correct!"}
 }
-console.log(verifyGuess(5, secretNumber)); //checking that this works
+//console.log(verifyGuess(5, secretNumber)); //checking that this works
+
+//connect button with eventlistener onClick
+const guessInput = document.getElementById('guess-number')
+const answer = document.getElementById('answer')
+const submitButton = document.getElementById('guess-button')
+
+submitButton.addEventListener("click", () => {
+//read the user input and convert it to a number
+    const userGuess = Number(guessInput.value);
+//call back verifyGuess function and set the message as the text
+    answer.textContent = verifyGuess(userGuess,secretNumber);
+});
