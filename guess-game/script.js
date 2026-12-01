@@ -8,5 +8,7 @@ let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + min
 console.log(secretNumber) //checking that this works
 
 //add input from user with a submit button
+
+
 //connect button with eventlistener onClick
 //add a function that checks for guessed number and display whether the answer is higher, lower, or correct
