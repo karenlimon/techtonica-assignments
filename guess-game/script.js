@@ -26,22 +26,26 @@ const submitButton = document.getElementById('guess-button')
 const wrongAttempt = document.getElementById('wrong-guesses')
 
 submitButton.addEventListener("click", () => { 
-//read the user input and convert it to a number
+    //read the user input and convert it to a number
     const userGuess = Number(guessInput.value);
 
-//call back verifyGuess function and set the message as the text
+    //call back verifyGuess function and set the message as the text
     answer.textContent = verifyGuess(userGuess,secretNumber);
 
-//if answer is not correct, then add ++ to the word count
-//display the total number of wrong attempts in wrong-guesses
+    //if answer is not correct, then add ++ to the word count
+    //display the total number of wrong attempts in wrong-guesses
     if (answer !== "Correct!") {
         countWrongAttempts++;
         wrongAttempt.textContent = countWrongAttempts;
     }
     console.log(countWrongAttempts);  //checking that this works
-});
+    
+    //List of numbers you've already guessed
+    //start with an empty array and push input into an array in a loop
+    guessedNums.push(userGuess);
+    console.log(guessedNums);
+    });
 
-//List of numbers you've already guessed
-//start with an empty array and push input into an array
+
 //display the array with the list of numbers using DOM
 //test
