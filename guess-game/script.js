@@ -48,7 +48,17 @@ submitButton.addEventListener("click", () => {
 
     //display the array with the list of numbers using DOM & test
     guessList.textContent = guessedNums;
-    
+
     });
+
+    //Reset button
+    const resetButton = document.getElementById('reset-button');
+
+    resetButton.addEventListener("click", () => {
+        countWrongAttempts = 0;
+        wrongAttempt.textContent = countWrongAttempts;
+        guessedNums = [];
+        guessList.textContent = guessedNums;
+     });
 
 
