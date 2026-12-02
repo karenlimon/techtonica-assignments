@@ -33,6 +33,8 @@ submitButton.addEventListener("click", () => {
 //display the total number of wrong attempts in wrong-guesses
     if (answer !== "Correct!") {
         countWrongAttempts++;
+        wrongAttempt.textContent = countWrongAttempts;
+
     }
     console.log(countWrongAttempts);  //checking that this works
 });
