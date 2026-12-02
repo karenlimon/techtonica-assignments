@@ -20,10 +20,11 @@ function verifyGuess(guess, secret) {
 //console.log(verifyGuess(5, secretNumber)); //checking that this works
 
 //connect button with eventlistener onClick
-const guessInput = document.getElementById('guess-number')
-const answer = document.getElementById('answer')
-const submitButton = document.getElementById('guess-button')
-const wrongAttempt = document.getElementById('wrong-guesses')
+const guessInput = document.getElementById('guess-number');
+const answer = document.getElementById('answer');
+const submitButton = document.getElementById('guess-button');
+const wrongAttempt = document.getElementById('wrong-guesses');
+const guessList = document.getElementById('list-guesses');
 
 submitButton.addEventListener("click", () => { 
     //read the user input and convert it to a number
@@ -44,8 +45,10 @@ submitButton.addEventListener("click", () => {
     //start with an empty array and push input into an array in a loop
     guessedNums.push(userGuess);
     console.log(guessedNums);
+
+    //display the array with the list of numbers using DOM & test
+    guessList.textContent = guessedNums;
+    
     });
 
 
-//display the array with the list of numbers using DOM
-//test
