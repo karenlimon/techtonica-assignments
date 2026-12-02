@@ -22,13 +22,20 @@ function verifyGuess(guess, secret) {
 const guessInput = document.getElementById('guess-number')
 const answer = document.getElementById('answer')
 const submitButton = document.getElementById('guess-button')
+const wrongAttempt = document.getElementById('wrong-guesses')
 
-submitButton.addEventListener("click", () => {
+submitButton.addEventListener("click", () => { 
 //read the user input and convert it to a number
     const userGuess = Number(guessInput.value);
 //call back verifyGuess function and set the message as the text
     answer.textContent = verifyGuess(userGuess,secretNumber);
-});
-
 //if userGuess is not correct, then add ++ to the word count
 //display the total number of wrong attempts in wrong-guesses
+    if (answer !== "Correct!") {
+        countWrongAttempts++;
+    }
+    console.log(countWrongAttempts);  //checking that this works
+});
+
+
+
