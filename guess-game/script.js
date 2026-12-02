@@ -2,7 +2,8 @@
 const gameTitle = "Guess the Secret Number"; //variable is declared with const because this variable will not need to be changed
 let minNumber = 1;
 let maxNumber = 100;
-let countWrongAttempts = 0; 
+let countWrongAttempts = 0;
+let guessedNums = []; 
 
 //generate the random number
 let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
