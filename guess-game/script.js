@@ -61,4 +61,12 @@ submitButton.addEventListener("click", () => {
         guessList.textContent = guessedNums;
      });
 
+     //.pop() - give players 1 undo - chance to remove their last guess
+     
+
+
+
+     // .shift() - create a countdown 5,4,3,2,1 so players know how many chances are left
+     // .unshift() - you've guess 5 amount of times - maybe can make a list of how far away their guesses are from the correct answer? and if they're really far multiple times, give a hint?
+
 
