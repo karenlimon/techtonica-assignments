@@ -64,6 +64,7 @@ submitButton.addEventListener("click", () => {
         wrongAttempt.textContent = countWrongAttempts;
         guessedNums = [];
         guessList.textContent = guessedNums;
+        chances = [5, 4, 3, 2, 1];
      });
 
      //.pop() - give players 1 undo - chance to remove their last guess
