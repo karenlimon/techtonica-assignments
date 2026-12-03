@@ -73,15 +73,12 @@ submitButton.addEventListener("click", () => {
             //set hasUsedUndo to true to prevent using again/disable button
             undoUsed = true;
             undoButton.disabled = true;
+            //-1 to countWrongAttempts, added -- to the front so it subtracts first then returns the number
+            --countWrongAttempts; 
         }
      });
     
     
-    
-
-
-
-
      // .shift() - create a countdown 5,4,3,2,1 so players know how many chances are left
      // .unshift() - you've guess 5 amount of times - maybe can make a list of how far away their guesses are from the correct answer? and if they're really far multiple times, give a hint?
 
