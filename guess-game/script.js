@@ -3,7 +3,8 @@ const gameTitle = "Guess the Secret Number"; //variable is declared with const b
 let minNumber = 1;
 let maxNumber = 100;
 let countWrongAttempts = 0;
-let guessedNums = []; 
+let guessedNums = [];
+let undoUsed = false; //want to track if the undo was used
 
 //generate the random number
 let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
@@ -25,6 +26,7 @@ const answer = document.getElementById('answer');
 const submitButton = document.getElementById('guess-button');
 const wrongAttempt = document.getElementById('wrong-guesses');
 const guessList = document.getElementById('list-guesses');
+const undoButton = document.getElementById('undo-button');
 
 submitButton.addEventListener("click", () => { 
     //read the user input and convert it to a number
@@ -62,7 +64,7 @@ submitButton.addEventListener("click", () => {
      });
 
      //.pop() - give players 1 undo - chance to remove their last guess
-     
+
 
 
 
