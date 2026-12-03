@@ -53,6 +53,15 @@ submitButton.addEventListener("click", () => {
     //display the array with the list of numbers using DOM & test
     guessList.textContent = guessedNums;
 
+    if (chances.length > 0) {
+                chances.shift();
+                guessCountdown.textContent = chances[0];
+
+              if (chances.length === 0) {
+                alert.textContent = "Game over! You're out of chances!";
+                submitButton.disabled = true; //set to false when reset button is clicked
+                }};
+
     });
 
     //Reset button
@@ -82,16 +91,7 @@ submitButton.addEventListener("click", () => {
             --countWrongAttempts; 
         }
 
-        function chancesCountdown() {
-            chances.shift();
-
-            if (chances.length === 0) {
-                alert.textContent = "Game over! You're out of chances!";
-                submitButton.disabled = true; //set to false when reset button is clicked
-            } else {// display chances}
-
-        }
-     });
+        });
     
      // .shift() - create a countdown 5,4,3,2,1 so players know how many chances are left
      // create an array with 54321
