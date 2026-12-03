@@ -1,4 +1,4 @@
-//declare variables
+//declare variables - these are global scope variables that can be used throughout the full file
 const gameTitle = "Guess the Secret Number"; //variable is declared with const because this variable will not need to be changed
 let minNumber = 1;
 let maxNumber = 100;
@@ -32,7 +32,7 @@ const guessCountdown = document.getElementById('remaining-guesses');
 
 submitButton.addEventListener("click", () => { 
     //read the user input and convert it to a number
-    const userGuess = Number(guessInput.value);
+    const userGuess = Number(guessInput.value); //example of local scope variable that can only be used within this function
 
     //call back verifyGuess function and set the message as the text
     answer.textContent = verifyGuess(userGuess,secretNumber);
