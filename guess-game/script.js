@@ -5,6 +5,7 @@ let maxNumber = 100;
 let countWrongAttempts = 0;
 let guessedNums = [];
 let undoUsed = false; //want to track if the undo was used
+let chances = [5, 4, 3, 2, 1] //5 chances initially
 
 //generate the random number
 let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
@@ -80,8 +81,13 @@ submitButton.addEventListener("click", () => {
         }
      });
     
-    
      // .shift() - create a countdown 5,4,3,2,1 so players know how many chances are left
+     // create an array with 54321
+
+     // create a variable with currentChances
+     //when length is 0 then message is "Game over! No chances left!"
+
+
      // .unshift() - you've guess 5 amount of times - maybe can make a list of how far away their guesses are from the correct answer? and if they're really far multiple times, give a hint?
 
 
