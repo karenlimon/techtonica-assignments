@@ -57,6 +57,8 @@ submitButton.addEventListener("click", () => {
     const resetButton = document.getElementById('reset-button');
 
     resetButton.addEventListener("click", () => {
+        undoUsed = false;
+        undoButton.disabled = false;
         countWrongAttempts = 0;
         wrongAttempt.textContent = countWrongAttempts;
         guessedNums = [];
