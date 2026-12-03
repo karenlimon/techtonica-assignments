@@ -20,7 +20,7 @@ function verifyGuess(guess, secret) {
 }
 //console.log(verifyGuess(5, secretNumber)); //checking that this works
 
-//connect button with eventlistener onClick
+//connect buttons with eventlistener onClick
 const guessInput = document.getElementById('guess-number');
 const answer = document.getElementById('answer');
 const submitButton = document.getElementById('guess-button');
@@ -64,7 +64,11 @@ submitButton.addEventListener("click", () => {
      });
 
      //.pop() - give players 1 undo - chance to remove their last guess
-
+    //add button eventlistener click to function
+    //only allow undo button if it has not been used and they have already started guessing
+    //if undo button clicked then remove the last guess 
+    //set hasUsedUndo to true to prevent using again/disable button
+}
 
 
 
