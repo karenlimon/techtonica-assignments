@@ -28,6 +28,7 @@ const submitButton = document.getElementById('guess-button');
 const wrongAttempt = document.getElementById('wrong-guesses');
 const guessList = document.getElementById('list-guesses');
 const undoButton = document.getElementById('undo-button');
+const guessCountdown = document.getElementById('remaining-guesses');
 
 submitButton.addEventListener("click", () => { 
     //read the user input and convert it to a number
@@ -79,6 +80,16 @@ submitButton.addEventListener("click", () => {
             undoButton.disabled = true;
             //-1 to countWrongAttempts, added -- to the front so it subtracts first then returns the number
             --countWrongAttempts; 
+        }
+
+        function chancesCountdown() {
+            chances.shift();
+
+            if (chances.length === 0) {
+                alert.textContent = "Game over! You're out of chances!";
+                submitButton.disabled = true; //set to false when reset button is clicked
+            } else {// display chances}
+
         }
      });
     
