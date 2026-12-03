@@ -65,10 +65,20 @@ submitButton.addEventListener("click", () => {
 
      //.pop() - give players 1 undo - chance to remove their last guess
     //add button eventlistener click to function
-    //only allow undo button if it has not been used and they have already started guessing
-    //if undo button clicked then remove the last guess 
-    //set hasUsedUndo to true to prevent using again/disable button
-}
+    undoButton.addEventListener("click", () => {
+        //only allow undo button if it has not been used and they have already started guessing
+        if (!undoUsed && guessedNums.length > 0) { 
+            //if undo button clicked then remove the last guess 
+            guessedNums.pop();
+            //set hasUsedUndo to true to prevent using again/disable button
+            undoUsed = true;
+            undoButton.disabled = true;
+        }
+     });
+    
+    
+    
+
 
 
 
