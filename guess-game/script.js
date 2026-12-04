@@ -118,6 +118,10 @@ submitButton.addEventListener("click", () => {
         chances = [5, 4, 3, 2, 1];
         submitButton.disabled = false;
         guessCountdown.textContent = chances[0];
+        startTime = null;
+        timeDisplay.textContent = "";
+        startTimerButton.disabled = false;
+        startTimerButton.innerHTML = "⏲️ Start Timer";
      });
 
      //.pop() - give players 1 undo - chance to remove their last guess
