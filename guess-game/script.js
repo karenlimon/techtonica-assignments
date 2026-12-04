@@ -98,6 +98,7 @@ submitButton.addEventListener("click", () => {
     const resetButton = document.getElementById('reset-button');
 
     resetButton.addEventListener("click", () => {
+        answer.textContent = "";
         undoUsed = false;
         undoButton.disabled = false;
         countWrongAttempts = 0;
