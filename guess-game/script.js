@@ -61,6 +61,8 @@ const guessList = document.getElementById('list-guesses');
 const undoButton = document.getElementById('undo-button');
 const guessCountdown = document.getElementById('remaining-guesses');
 guessCountdown.textContent = chances[0]; //displays Guesses left: 5
+const startTimerButton = document.getElementById("timer-button");
+const timeDisplay = document.getElementById("time-display");
 
 submitButton.addEventListener("click", () => { 
     //read the user input and convert it to a number
