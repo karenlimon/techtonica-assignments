@@ -12,6 +12,8 @@ const difficultyLevels = [
     ["hard", 1, 100]]; //const variable because this will not need to change in the future
 let secretNumber = setRandomNum(1,10); //sets difficulty to easy initially
 console.log(secretNumber)
+let startTime = null //initially null unless player clicks button
+const elapsedDate = new Date(0); //sets time passed to 0
 
 //create 3 buttons or drop down with difficulty levels
 //create a variable with easy (1-10), medium (1,50), and hard (1-100)
