@@ -2,23 +2,27 @@ body {
     background-color: #ebfea9;
     color: #4c5c02;
     text-align: center;
+    font-size: large;
 }
 
 button {
     border: 2px solid #4B005F;  
     border-radius: 12px; /*creates rounded corners for button*/ 
     background-color:#F5D7FF;
-    padding: 8px; /*makes button bigger*/ 
+    padding: 8px; /*makes button bigger*/
+    font-size: large; 
 }
 
 input {
     padding: 8px;
     border-radius: 12px; /*creates rounded corners for input*/
-    border: 2px solid #4B005F;   
+    border: 2px solid #4B005F;
+    font-size: large;   
 }
 
 select {
     padding: 8px;
     border-radius: 12px; /*creates rounded corners for select*/
-    border: 2px solid #4B005F;   
+    border: 2px solid #4B005F;
+    font-size: large;   
 }
