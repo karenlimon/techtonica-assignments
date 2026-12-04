@@ -126,6 +126,10 @@ submitButton.addEventListener("click", () => {
 
         });
     
+//optional timer for game
+//when the player presses start time button, the current time will be saved
+//when the player guesses correct, the starting point from the current time from the time saved to get the total time
+//reset button will reset the time
     
      
 
