@@ -6,6 +6,11 @@ let countWrongAttempts = 0;
 let guessedNums = [];
 let undoUsed = false; //want to track if the undo was used
 let chances = [5, 4, 3, 2, 1] //5 chances initially
+const difficultyLevels = [
+    ["Easy", 1, 10],
+    ["Medium", 1, 50],
+    ["Hard", 1, 100]]; //const variable because this will not need to change in the future
+
 
 //generate the random number
 let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
