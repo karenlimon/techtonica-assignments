@@ -10,3 +10,9 @@ button {
     background-color:#F5D7FF;
     padding: 8px; /*makes button bigger*/ 
 }
+
+input {
+    padding: 8px;
+    border-radius: 12px; /*creates rounded corners for input*/
+    border: 2px solid #4B005F;   
+}
