@@ -132,7 +132,25 @@ submitButton.addEventListener("click", () => {
     
 //optional timer for game
 //when the player presses start time button, the current time will be saved
+function startTimer() {
+    startTime = new Date (); //creates date object with the current date and time
+    startTimerButton.disabled = true; //this prevents from player starting time during the middle of guessing
+    startTimerButton.textContent = "⏳ Time recording. GO!...";
+}
+
+startTimerButton.addEventListener("click",startTimer);
+
 //when the player guesses correct, the starting point from the current time from the time saved to get the total time
+function getElapsedTime() {
+  if (startTime === null) {
+    return null; //null because the timer was not used
+  }
+
+  const elapsedTime = new Date() - startTime;
+  elapsedDate.setTime(elapsedTime);
+  return elapsedTime;
+}
+
 //reset button will reset the time
     
      
