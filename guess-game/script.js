@@ -27,13 +27,14 @@ function verifyGuess(guess, secret) {
 //console.log(verifyGuess(5, secretNumber)); //checking that this works
 
 //connect buttons with eventlistener onClick
-const guessInput = document.getElementById('guess-number');
-const answer = document.getElementById('answer');
+const guessInput = document.getElementById('guess-number'); //the players guess input
+const answer = document.getElementById('answer'); //where the alert of "correct" or "the secret number is higher/lower" is entered
 const submitButton = document.getElementById('guess-button');
 const wrongAttempt = document.getElementById('wrong-guesses');
 const guessList = document.getElementById('list-guesses');
 const undoButton = document.getElementById('undo-button');
 const guessCountdown = document.getElementById('remaining-guesses');
+const difficultyDropdown = document.getElementById('difficulty-level'); //difficulty dropdown select element
 
 submitButton.addEventListener("click", () => { 
     //read the user input and convert it to a number
