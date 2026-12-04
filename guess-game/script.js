@@ -58,6 +58,7 @@ const wrongAttempt = document.getElementById('wrong-guesses');
 const guessList = document.getElementById('list-guesses');
 const undoButton = document.getElementById('undo-button');
 const guessCountdown = document.getElementById('remaining-guesses');
+guessCountdown.textContent = chances[0]; //displays Guesses left: 5
 
 submitButton.addEventListener("click", () => { 
     //read the user input and convert it to a number
@@ -105,6 +106,7 @@ submitButton.addEventListener("click", () => {
         guessList.textContent = guessedNums;
         chances = [5, 4, 3, 2, 1];
         submitButton.disabled = false;
+        guessCountdown.textContent = chances[0];
      });
 
      //.pop() - give players 1 undo - chance to remove their last guess
@@ -123,14 +125,6 @@ submitButton.addEventListener("click", () => {
 
         });
     
-     // .shift() - create a countdown 5,4,3,2,1 so players know how many chances are left
-     // create an array with 54321
-
-     // create a variable with currentChances
-     //when length is 0 then message is "Game over! No chances left!"
-
-
-     // .unshift() - you've guess 5 amount of times - maybe can make a list of how far away their guesses are from the correct answer? and if they're really far multiple times, give a hint?
     
      
 
