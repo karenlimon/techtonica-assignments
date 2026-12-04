@@ -48,7 +48,13 @@ function verifyGuess(guess, secret) {
         return "The secret number is higher!"}
     else if (guess > secret) {
         return "The secret number is lower!"}
-    else { return "Correct!"}
+    else { 
+        //display the time in the <p>/time-display
+        const elapsed = getElapsedTime(); //variable for elapsed time recorded
+        if (elapsed !== null) {
+        timeDisplay.textContent = "Your time: " + (elapsed / 1000).toFixed(1) + " seconds";}
+        return "Correct!"
+    }
 }
 //console.log(verifyGuess(5, secretNumber)); //checking that this works
 
@@ -133,7 +139,7 @@ submitButton.addEventListener("click", () => {
 //optional timer for game
 //when the player presses start time button, the current time will be saved
 function startTimer() {
-    startTime = new Date (); //creates date object with the current date and time
+    startTime = new Date(); //creates date object with the current date and time
     startTimerButton.disabled = true; //this prevents from player starting time during the middle of guessing
     startTimerButton.textContent = "⏳ Time recording. GO!...";
 }
@@ -143,7 +149,7 @@ startTimerButton.addEventListener("click",startTimer);
 //when the player guesses correct, the starting point from the current time from the time saved to get the total time
 function getElapsedTime() {
   if (startTime === null) {
-    return null; //null because the timer was not used
+    return null ; //null because the timer was not used
   }
 
   const elapsedTime = new Date() - startTime;
