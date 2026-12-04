@@ -7,19 +7,38 @@ let guessedNums = [];
 let undoUsed = false; //want to track if the undo was used
 let chances = [5, 4, 3, 2, 1] //5 chances initially
 const difficultyLevels = [
-    ["Easy", 1, 10],
-    ["Medium", 1, 50],
-    ["Hard", 1, 100]]; //const variable because this will not need to change in the future
+    ["easy", 1, 10],
+    ["medium", 1, 50],
+    ["hard", 1, 100]]; //const variable because this will not need to change in the future
+let secretNumber = setRandomNum(1,10); //sets difficulty to easy initially
+console.log(secretNumber)
 
 //create 3 buttons or drop down with difficulty levels
 //create a variable with easy (1-10), medium (1,50), and hard (1-100)
 //connect drop down select options to js via dom
 //add eventlistener for dropdown to detect change in selected difficulty option
 //used selected option in difficultyLevels to set min and max values for random num generator
+const difficultyDropdown = document.getElementById('difficulty-level'); //difficulty dropdown select element
+
+difficultyDropdown.addEventListener("change", (event) => {
+    const selectedDifficulty = event.target.value;
+
+    difficultyLevels.forEach((difficultyLevel) => { //look through difficultly levels
+        if (difficultyLevel[0] === selectedDifficulty) { //check to see which of those levels matches selected difficulty
+            minNumber = difficultyLevel[1]
+            maxNumber = difficultyLevel[2]
+            secretNumber = setRandomNum(minNumber, maxNumber)
+        }
+    })
+});
+        
+function setRandomNum(minNumber, maxNumber) {
+    return Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
+    }; 
 
 //generate the random number
-let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
-console.log(secretNumber) //checking that this works
+//let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
+//console.log(secretNumber) //checking that this works
 
 //add a function that checks for guessed number and display whether the answer is higher, lower, or correct
 function verifyGuess(guess, secret) {
@@ -39,7 +58,6 @@ const wrongAttempt = document.getElementById('wrong-guesses');
 const guessList = document.getElementById('list-guesses');
 const undoButton = document.getElementById('undo-button');
 const guessCountdown = document.getElementById('remaining-guesses');
-const difficultyDropdown = document.getElementById('difficulty-level'); //difficulty dropdown select element
 
 submitButton.addEventListener("click", () => { 
     //read the user input and convert it to a number
