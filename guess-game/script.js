@@ -11,6 +11,11 @@ const difficultyLevels = [
     ["Medium", 1, 50],
     ["Hard", 1, 100]]; //const variable because this will not need to change in the future
 
+//create 3 buttons or drop down with difficulty levels
+//create a variable with easy (1-10), medium (1,50), and hard (1-100)
+//connect drop down select options to js via dom
+//add eventlistener for dropdown to detect change in selected difficulty option
+//used selected option in difficultyLevels to set min and max values for random num generator
 
 //generate the random number
 let secretNumber = Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
@@ -109,7 +114,5 @@ submitButton.addEventListener("click", () => {
 
      // .unshift() - you've guess 5 amount of times - maybe can make a list of how far away their guesses are from the correct answer? and if they're really far multiple times, give a hint?
     
-     //create 3 buttons or drop down with difficulty levels
-     //create a variable with easy (1-10), medium (1,50), and hard (1-100)
-     //use loop function
+     
 
