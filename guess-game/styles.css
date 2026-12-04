@@ -16,3 +16,9 @@ input {
     border-radius: 12px; /*creates rounded corners for input*/
     border: 2px solid #4B005F;   
 }
+
+select {
+    padding: 8px;
+    border-radius: 12px; /*creates rounded corners for select*/
+    border: 2px solid #4B005F;   
+}
