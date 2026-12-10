@@ -1,5 +1,5 @@
 import './App.css'
-//import useState from "React"
+import {useState} from "react";
 
 //add previous guess game HTML and convert it to JSX
 
