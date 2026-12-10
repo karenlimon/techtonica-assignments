@@ -1,10 +1,11 @@
 import './App.css'
-import {useState} from "react";
+import { useState } from "react";
 
 //add previous guess game HTML and convert it to JSX
 
 function App() {
   //initialize the difficulty variable with the initial value of easy using useState
+  const [difficulty, setDifficulty] = useState('easy'); 
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
 
