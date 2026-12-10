@@ -20,13 +20,13 @@ function App() {
     </p>
 
     
-    <label for="timer-button">Optional: Test how quick you can guess the number!</label>
+    <label htmlFor="timer-button">Optional: Test how quick you can guess the number!</label>
     <br/>
     <button id="timer-button">⏲️ Start Timer</button>
     <p id="time-display"></p>
     
    
-    <label for="difficulty-level">Choose your level:</label>
+    <label htmlFor="difficulty-level">Choose your level:</label>
     <select id="difficulty-level">
         <option value="easy">Easy</option>
         <option value="medium">Medium</option>
