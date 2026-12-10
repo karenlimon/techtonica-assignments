@@ -32,7 +32,7 @@ function App() {
     
    
     <label htmlFor="difficulty-level">Choose your level:</label>
-    <select id="difficulty-level">
+    <select value={difficulty} id="difficulty-level">
         <option value="easy">Easy</option>
         <option value="medium">Medium</option>
         <option value="hard">Hard</option>
