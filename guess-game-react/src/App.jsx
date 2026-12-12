@@ -2,6 +2,10 @@ import './App.css'
 import { useState } from "react";
 
 //add previous guess game HTML and convert it to JSX
+const difficultyLevels = {
+    easy: {min: 1, max: 10},
+    medium: {min: 1, max: 50},
+    hard: {min: 1, max: 100}};
 
 function App() {
   //initialize the difficulty variable with the initial value of easy using useState
