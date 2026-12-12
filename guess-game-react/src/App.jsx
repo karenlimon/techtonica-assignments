@@ -5,9 +5,11 @@ import { useState } from "react";
 
 function App() {
   //initialize the difficulty variable with the initial value of easy using useState
-  const [difficulty, setDifficulty] = useState('easy'); 
+  const [difficulty, setDifficulty] = useState('easy');
+
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
+  
 
   return (
     <>
@@ -32,7 +34,7 @@ function App() {
     
    
     <label htmlFor="difficulty-level">Choose your level:</label>
-    <select value={difficulty} id="difficulty-level">
+    <select value={difficulty} id="difficulty-level" onChange={(event) => setDifficulty(event.target.value)}>
         <option value="easy">Easy</option>
         <option value="medium">Medium</option>
         <option value="hard">Hard</option>
