@@ -43,7 +43,9 @@ function App() {
     
    
     <label htmlFor="difficulty-level">Choose your level:</label>
-    <select value={difficulty} id="difficulty-level" onChange={(event) => setDifficulty(event.target.value)}>
+    <select value={difficulty} id="difficulty-level" onChange={(event) => {setDifficulty(event.target.value) 
+      console.log(event.target.value)}}> {/* added console.log to make sure the difficulty was being set correctly */}
+      {/* add setSecretNumber to the handler and console.log to make sure it is working correctly */}
         <option value="easy">Easy</option>
         <option value="medium">Medium</option>
         <option value="hard">Hard</option>
@@ -71,3 +73,20 @@ function App() {
 }
 
 export default App;
+
+
+//Have some sort of input that you receive from one component that you pass to another (such as number of tries, hi/low number, etc.)
+  //Number of tries component and render it here
+  //create a file called NUMofTries.jsx
+  //write a component that calculates num of tries in NUMofTries.jsx
+  //render it in App.jsx
+//Have some sort of counter that uses the useState hook to update the score or count to the screen
+  //aspects of project that will have UseState hooks are secret number generator, difficulty set, wrong guesses, guesses left, and list of guesses. if time work on all of them, but get rid of some if limited on time
+//Have a parent component pass data to a child component via props
+  //parent component = App.jsx, child component = UndoButton.jsx
+  //parent comp passes lastest Guess data to undoButton and UndoButton.jsx has js function that removes latest guess from all guesses in the array
+//Have a child component
+  //UndoButton.jsx
+//Have at least 1 piece of state that is modified during the game
+  //met by useState functions above
+
