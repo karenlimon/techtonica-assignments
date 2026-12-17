@@ -7,7 +7,12 @@ const difficultyLevels = {
     medium: {min: 1, max: 50},
     hard: {min: 1, max: 100}};
 
+
+
 function App() {
+  //created useState for secret number and set it to null
+  const [secretNumber, setSecretNumber] = useState();
+
   //initialize the difficulty variable with the initial value of easy using useState
   const [difficulty, setDifficulty] = useState('easy');
 
