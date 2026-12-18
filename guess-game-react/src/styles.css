@@ -1,3 +1,11 @@
+h1 {
+    color: #480355;
+}
+
+h2 {
+    color: #480355;
+}
+
 body {
     background-color: #ebfea9;
     color: #4c5c02;
@@ -9,20 +17,30 @@ button {
     border: 2px solid #4B005F;  
     border-radius: 12px; /*creates rounded corners for button*/ 
     background-color:#F5D7FF;
+    color: #480355;
     padding: 8px; /*makes button bigger*/
     font-size: large; 
+    margin: 8px; /* Space outside/around the field */   
 }
 
 input {
     padding: 8px;
     border-radius: 12px; /*creates rounded corners for input*/
     border: 2px solid #4B005F;
-    font-size: large;   
+    font-size: large;
+    background-color: #86cebb;
+    color: #480355;
+    margin: 8px; /* Space outside/around the field */ 
+    text-align: center;
 }
 
 select {
     padding: 8px;
     border-radius: 12px; /*creates rounded corners for select*/
     border: 2px solid #4B005F;
-    font-size: large;   
+    background-color: #86cebb;   
+    font-size: large;
+     color: #480355;
+    margin: 8px; /* Space outside/around the field */  
+    text-align: center; 
 }
