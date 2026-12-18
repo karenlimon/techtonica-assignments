@@ -1,4 +1,4 @@
-export function UndoButton({setWrongGuesses, setRemainingGuesses, listGuesses, undoButtonDisabled,setUndoUsed}) {
+export function UndoButton({setWrongGuesses, setRemainingGuesses, listGuesses, undoButtonDisabled,setUndoUsed,text}) {
     function handleUndo() {
         //if undo button clicked then remove the last guess 
         listGuesses.pop();
@@ -8,10 +8,9 @@ export function UndoButton({setWrongGuesses, setRemainingGuesses, listGuesses, u
         setWrongGuesses(wrongGuesses => wrongGuesses - 1);
         //adds 1 to remainingGuesses count
         setRemainingGuesses(remainingGuesses => remainingGuesses - 1);
-
     }
                   
     return (
-        <button onClick={handleUndo()} disabled={undoButtonDisabled}></button>
+        <button onClick={handleUndo} disabled={undoButtonDisabled}>{text}</button>
     )
 }
