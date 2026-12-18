@@ -103,7 +103,8 @@ function App() {
     <p id="remaining-guesses">Guesses left:{remainingGuesses}</p>
 
   
-    <p>What you've guessed so far: <span id="list-guesses"></span></p>
+    <p id="list-guesses">What you've guessed so far: </p>
+   
     
 
     <button id="undo-button">Undo Last Guess</button>
