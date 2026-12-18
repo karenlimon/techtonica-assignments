@@ -2,7 +2,8 @@ import './App.css'
 import { useState } from "react";
 import { SubmitButton } from './SubmitButton';
 import { UndoButton } from './UndoButton';
-import { ResetButton } from './ResetButton';
+import { ResetButton } from './ResetButton'
+import './styles.css';
 
 //add previous guess game HTML and convert it to JSX
 const difficultyLevels = {
