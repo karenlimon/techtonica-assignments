@@ -8,7 +8,7 @@ const difficultyLevels = {
     hard: {min: 1, max: 100}};
 
 //random number function
-    function setRandomNum(minNumber, maxNumber) {
+function setRandomNum(minNumber, maxNumber) {
     return Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
 };
 
@@ -97,8 +97,10 @@ export default App;
 //Have some sort of counter that uses the useState hook to update the score or count to the screen
   //aspects of project that will have UseState hooks are secret number generator, difficulty set, wrong guesses, guesses left, and list of guesses. if time work on all of them, but get rid of some if limited on time
 //Have a parent component pass data to a child component via props
+  ////submit button can also be a child component
   //parent component = App.jsx, child component = UndoButton.jsx
   //parent comp passes lastest Guess data to undoButton and UndoButton.jsx has js function that removes latest guess from all guesses in the array
+  
 //Have a child component
   //UndoButton.jsx
 //Have at least 1 piece of state that is modified during the game
