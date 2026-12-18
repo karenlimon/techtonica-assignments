@@ -84,11 +84,6 @@ function App() {
     </p>
 
     
-    <label htmlFor="timer-button">Optional: Test how quick you can guess the number!</label>
-    <br/>
-    <button id="timer-button">⏲️ Start Timer</button>
-    <p id="time-display"></p>
-    
    
     <label htmlFor="difficulty-level">Choose your level:</label>
     <select value={difficulty} id="difficulty-level" onChange={handleDifficultyChange}> 
