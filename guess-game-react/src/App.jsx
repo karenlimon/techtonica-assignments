@@ -50,11 +50,13 @@ function App() {
         setMessage("The secret number is higher!")
         setWrongGuesses(wrongGuesses => wrongGuesses + 1)
         setRemainingGuesses(remainingGuesses => remainingGuesses -1)
+        setListGuesses((listGuesses) => [...listGuesses, guess])
       }
     else if (guess > secretNumber) {
         setMessage("The secret number is lower!")
         setWrongGuesses(wrongGuesses => wrongGuesses + 1)
         setRemainingGuesses(remainingGuesses => remainingGuesses -1)
+        setListGuesses((listGuesses) => [...listGuesses, guess])
       }
     else if (guess == secretNumber) { 
         setMessage("Correct!") 
@@ -103,7 +105,8 @@ function App() {
     <p id="remaining-guesses">Guesses left:{remainingGuesses}</p>
 
   
-    <p id="list-guesses">What you've guessed so far: </p>
+    <p id="list-guesses">What you've guessed so far:{listGuesses.join(', ')} </p>
+
    
     
 
