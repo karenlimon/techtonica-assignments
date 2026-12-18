@@ -1,4 +1,4 @@
-import './App.css'
+import './App.css';
 import { useState } from "react";
 import { SubmitButton } from './SubmitButton';
 import { UndoButton } from './UndoButton';
@@ -73,15 +73,30 @@ function App() {
     <>
     <h1>🎲 Guess the Secret Number</h1>
 
-    <p>I have a number in mind.. Can you guess it?👀</p>
-    <p>Pick your difficulty level below.
-        <br/>
-        <br/>
+    <h2>I have a number in mind.. Can you guess it?👀</h2>
+    <br/>
+
+    <h2>How to play</h2>
+
+    <p>1️⃣ Pick your difficulty level: 
+    
+      <br/>
         Easy mode: the Number is from 1-10.
-        <br/>
+      <br/>
         Medium mode: the Number is from 1-50.
-        <br/>
+      <br/>
         Hard mode: the Number is from 1-100.
+      <br/>
+      <br/>
+          2️⃣ Type a number and press "Submit your Guess!"
+      <br/>
+      <br/>
+          3️⃣ Use the higher/lower hint to guide your next guess.
+      <br/>
+      <br/>
+          4️⃣ Win by finding the number before you run out of guesses.
+      <br/>
+      <br/>      
     </p>
 
     
@@ -96,7 +111,7 @@ function App() {
     
     <input type="number" id="guess-number" onChange={(event) => setGuess(event.target.value)}/>
 
-    <SubmitButton text={"Submit your guess!"} color={'#F5D7FF'} onClick={() => console.log(handleSubmit(guess,secretNumber))} disabled={submitButtonDisabled}/> 
+    <SubmitButton text={"✔️Submit your guess!"} color={'#F5D7FF'} onClick={() => console.log(handleSubmit(guess,secretNumber))} disabled={submitButtonDisabled}/> 
 
     <p id="answer">{message}</p>
 
@@ -110,9 +125,9 @@ function App() {
 
    
     
-    <UndoButton text={"Undo your last guess"} setWrongGuesses={setWrongGuesses} setRemainingGuesses={setRemainingGuesses} listGuesses={listGuesses} undoButtonDisabled={undoButtonDisabled} setUndoUsed={setUndoUsed} />
+    <UndoButton text={"⏪ Undo your last guess"} setWrongGuesses={setWrongGuesses} setRemainingGuesses={setRemainingGuesses} listGuesses={listGuesses} undoButtonDisabled={undoButtonDisabled} setUndoUsed={setUndoUsed} />
 
-    <ResetButton text={"Reset"} setDifficulty={setDifficulty} setWrongGuesses={setWrongGuesses} setRemainingGuesses={setRemainingGuesses} setListGuesses={setListGuesses} setMessage={setMessage} />
+    <ResetButton text={"🆕 Reset"} setDifficulty={setDifficulty} setWrongGuesses={setWrongGuesses} setRemainingGuesses={setRemainingGuesses} setListGuesses={setListGuesses} setMessage={setMessage} />
   </>
   )}
 
