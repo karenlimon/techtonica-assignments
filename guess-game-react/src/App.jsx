@@ -33,6 +33,8 @@ function App() {
   const [message,setMessage] = useState("");
   //variable submitButtonDisabled and set value to whether there are any remaining guesses
   const submitButtonDisabled = remainingGuesses === 0;
+  //undoButton variable
+  const undoButtonDisabled = listGuesses.length === 0; //has to be equal to 0, it will be enabled once a guess is entered
  
 
   //add value=difficulty on the select below
