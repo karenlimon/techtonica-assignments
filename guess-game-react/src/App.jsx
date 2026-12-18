@@ -12,9 +12,14 @@ const difficultyLevels = {
 function App() {
   //created useState for secret number and set it to null
   const [secretNumber, setSecretNumber] = useState();
-
   //initialize the difficulty variable with the initial value of easy using useState
   const [difficulty, setDifficulty] = useState('easy');
+  //wrong guesses variable and initializes variable to 0
+  const [wrongGuesses, setWrongGuesses] = useState('0')
+  //guesses left and initializes variable to 5
+  const [remainingGuesses, setRemainingGuesses] = useState('5')
+  //list of guesses and initializes variable array to 0
+  const [listGuesses, setListGuesses] = useState('5')
 
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
