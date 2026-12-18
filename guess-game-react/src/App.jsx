@@ -26,6 +26,9 @@ function App() {
   const [remainingGuesses, setRemainingGuesses] = useState('5');
   //list of guesses and initializes variable array to 0
   const [listGuesses, setListGuesses] = useState('5');
+  //variable for input/guess to capture the guess and set it to empty
+  const [guess, setGuess] = useState();
+  console.log(guess) ////temporay for testing REMOVE at the end
 
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
@@ -67,7 +70,8 @@ function App() {
     </select>
 
     
-    <input type="number" id="guess-number"/>
+    <input type="number" id="guess-number" onChange={(event) => setGuess(event.target.value)}/>
+
     <SubmitButton text={"Submit your guess!"} color={'#F5D7FF'}/> 
 
     <p id="answer"></p>
