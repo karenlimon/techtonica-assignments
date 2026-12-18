@@ -34,8 +34,9 @@ function App() {
   //variable submitButtonDisabled and set value to whether there are any remaining guesses
   const submitButtonDisabled = remainingGuesses === 0;
   //undoButton variable
-  const undoButtonDisabled = listGuesses.length === 0; //has to be equal to 0, it will be enabled once a guess is entered
- 
+  const [undoUsed, setUndoUsed] = useState(false);
+  const undoButtonDisabled = listGuesses.length === 0 || undoUsed; //has to be equal to 0, it will be enabled once a guess is entered
+                            // true                       // false
 
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
@@ -111,7 +112,7 @@ function App() {
 
    
     
-
+    
     <button id="undo-button">Undo Last Guess</button>
 
     <button id="reset-button">Reset</button>
