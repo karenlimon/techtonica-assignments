@@ -4,13 +4,13 @@
 
 //import {useState} from "react"
 
-export function SubmitButton({color, text}) {
-   
+export function SubmitButton({color, text, onClick, disabled=false}) {
+
 return(
     <>
-    <button style={{backgroundColor: color}}>
+    <button style={{backgroundColor: color}} onClick={onClick} disabled={disabled}>
         <p>{text}</p>
     </button>
-    </>
+    </> 
 )
 }
