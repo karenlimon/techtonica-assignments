@@ -25,7 +25,7 @@ function App() {
   //guesses left and initializes variable to 5
   const [remainingGuesses, setRemainingGuesses] = useState('5');
   //list of guesses and initializes variable array to 0
-  const [listGuesses, setListGuesses] = useState('5');
+  const [listGuesses, setListGuesses] = useState([]);
   //variable for input/guess to capture the guess and set it to empty
   const [guess, setGuess] = useState();
   console.log(guess); //temporay for testing REMOVE at the end
