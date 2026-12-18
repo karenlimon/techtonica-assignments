@@ -29,6 +29,8 @@ function App() {
   //variable for input/guess to capture the guess and set it to empty
   const [guess, setGuess] = useState();
   console.log(guess); //temporay for testing REMOVE at the end
+  //variable for message and sets it to empty string
+  const [message,setMessage] = useState(""); 
 
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
@@ -42,11 +44,11 @@ function App() {
 
   function handleSubmit(guess, secretNumber) {
     if (guess < secretNumber) {
-        return "The secret number is higher!"}
+        setMessage("The secret number is higher!")}
     else if (guess > secretNumber) {
-        return "The secret number is lower!"}
+        setMessage("The secret number is lower!")}
     else if (guess === secretNumber) { 
-        return "Correct!" 
+        setMessage("Correct!") 
   }};
 
   return (
@@ -83,7 +85,7 @@ function App() {
 
     <SubmitButton text={"Submit your guess!"} color={'#F5D7FF'} onClick={() => console.log(handleSubmit(guess,secretNumber))}/> 
 
-    <p id="answer"></p>
+    <p id="answer" ></p>
 
     
     <p>Wrong guesses: <span id="wrong-guesses"></span></p>
