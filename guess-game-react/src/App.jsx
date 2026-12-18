@@ -113,8 +113,7 @@ function App() {
 
    
     
-    
-    <button id="undo-button">Undo Last Guess</button>
+    <UndoButton text={"Undo your last guess"} setWrongGuesses={setWrongGuesses} setRemainingGuesses={setRemainingGuesses} listGuesses={listGuesses} undoButtonDisabled={undoButtonDisabled} setUndoUsed={setUndoUsed} />
 
     <button id="reset-button">Reset</button>
     </>
