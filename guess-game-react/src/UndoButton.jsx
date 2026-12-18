@@ -1,3 +1,5 @@
+import './styles.css';
+
 export function UndoButton({setWrongGuesses, setRemainingGuesses, listGuesses, undoButtonDisabled,setUndoUsed,text}) {
     function handleUndo() {
         //if undo button clicked then remove the last guess 

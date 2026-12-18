@@ -3,6 +3,7 @@
 //else then add +1 to wrong guesses, add input to list of guesses, and guesses left -1
 
 //import {useState} from "react"
+import './styles.css';
 
 export function SubmitButton({color, text, onClick, disabled=false}) {
 
