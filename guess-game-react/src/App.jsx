@@ -1,5 +1,6 @@
 import './App.css'
 import { useState } from "react";
+import { SubmitButton } from './SubmitButton';
 
 //add previous guess game HTML and convert it to JSX
 const difficultyLevels = {
@@ -66,7 +67,8 @@ function App() {
     </select>
 
     
-    <input type="number" id="guess-number"/> <button id="guess-button">Guess</button>
+    <input type="number" id="guess-number"/>
+    <SubmitButton text={"Submit your guess!"} color={'#F5D7FF'}/> 
 
     <p id="answer"></p>
 

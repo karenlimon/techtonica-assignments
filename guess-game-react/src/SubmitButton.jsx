@@ -1,15 +1,16 @@
-import {useState} from "react"
+//child component of App.jsx
+//create function, if input is = to setSecretNum, then alert or message saying congratulations
+//else then add +1 to wrong guesses, add input to list of guesses, and guesses left -1
 
-export function submitFunction{()} {
+//import {useState} from "react"
 
-
-
-
-
-
+export function SubmitButton({color, text}) {
+   
 return(
     <>
+    <button style={{backgroundColor: color}}>
+        <p>{text}</p>
+    </button>
     </>
 )
-
 }
