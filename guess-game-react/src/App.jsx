@@ -7,23 +7,34 @@ const difficultyLevels = {
     medium: {min: 1, max: 50},
     hard: {min: 1, max: 100}};
 
+//random number function
+    function setRandomNum(minNumber, maxNumber) {
+    return Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
+};
 
 
 function App() {
   //created useState for secret number and set it to null
-  const [secretNumber, setSecretNumber] = useState();
+  const [secretNumber, setSecretNumber] = useState(() => setRandomNum(1,10));
+  console.log(secretNumber); //temporay REMOVE at the end
   //initialize the difficulty variable with the initial value of easy using useState
   const [difficulty, setDifficulty] = useState('easy');
   //wrong guesses variable and initializes variable to 0
-  const [wrongGuesses, setWrongGuesses] = useState('0')
+  const [wrongGuesses, setWrongGuesses] = useState('0');
   //guesses left and initializes variable to 5
-  const [remainingGuesses, setRemainingGuesses] = useState('5')
+  const [remainingGuesses, setRemainingGuesses] = useState('5');
   //list of guesses and initializes variable array to 0
-  const [listGuesses, setListGuesses] = useState('5')
+  const [listGuesses, setListGuesses] = useState('5');
 
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
-  
+  function handleDifficultyChange(event) {
+    const selectedDifficulty = event.target.value;
+    const { min, max } = difficultyLevels[selectedDifficulty];
+
+    setDifficulty(selectedDifficulty);
+    setSecretNumber(setRandomNum(min, max));
+  };
 
   return (
     <>
@@ -48,9 +59,7 @@ function App() {
     
    
     <label htmlFor="difficulty-level">Choose your level:</label>
-    <select value={difficulty} id="difficulty-level" onChange={(event) => {setDifficulty(event.target.value) 
-      console.log(event.target.value)}}> {/* added console.log to make sure the difficulty was being set correctly */}
-      {/* add setSecretNumber to the handler and console.log to make sure it is working correctly */}
+    <select value={difficulty} id="difficulty-level" onChange={handleDifficultyChange}> 
         <option value="easy">Easy</option>
         <option value="medium">Medium</option>
         <option value="hard">Hard</option>
