@@ -31,6 +31,8 @@ function App() {
   console.log(guess); //temporay for testing REMOVE at the end
   //variable for message and sets it to empty string
   const [message,setMessage] = useState("");
+  //variable submitButtonDisabled and set value to whether there are any remaining guesses
+  const submitButtonDisabled = remainingGuesses === 0;
  
 
   //add value=difficulty on the select below
@@ -91,7 +93,7 @@ function App() {
     
     <input type="number" id="guess-number" onChange={(event) => setGuess(event.target.value)}/>
 
-    <SubmitButton text={"Submit your guess!"} color={'#F5D7FF'} onClick={() => console.log(handleSubmit(guess,secretNumber))}/> 
+    <SubmitButton text={"Submit your guess!"} color={'#F5D7FF'} onClick={() => console.log(handleSubmit(guess,secretNumber))} disabled={submitButtonDisabled}/> 
 
     <p id="answer">{message}</p>
 
