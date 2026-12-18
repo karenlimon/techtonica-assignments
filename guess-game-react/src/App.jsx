@@ -21,7 +21,7 @@ function App() {
   //initialize the difficulty variable with the initial value of easy using useState
   const [difficulty, setDifficulty] = useState('easy');
   //wrong guesses variable and initializes variable to 0
-  const [wrongGuesses, setWrongGuesses] = useState('0');
+  const [wrongGuesses, setWrongGuesses] = useState(0);
   //guesses left and initializes variable to 5
   const [remainingGuesses, setRemainingGuesses] = useState('5');
   //list of guesses and initializes variable array to 0
@@ -45,16 +45,17 @@ function App() {
 
   function handleSubmit(guess, secretNumber) {
     if (guess < secretNumber) {
-        setMessage("The secret number is higher!")}
+        setMessage("The secret number is higher!")
+        setWrongGuesses(wrongGuesses => wrongGuesses + 1)
+      }
     else if (guess > secretNumber) {
-        setMessage("The secret number is lower!")}
+        setMessage("The secret number is lower!")
+        setWrongGuesses(wrongGuesses => wrongGuesses + 1)
+      }
     else if (guess == secretNumber) { 
         setMessage("Correct!") 
   }};
 
-  function handleTries() {
-    (setWrongGuesses(wrongGuesses => wrongGuesses + 1))
-  }
 
   return (
     <>
