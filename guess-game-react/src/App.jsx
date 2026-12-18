@@ -45,7 +45,7 @@ function App() {
         return "The secret number is higher!"}
     else if (guess > secretNumber) {
         return "The secret number is lower!"}
-    else { 
+    else if (guess === secretNumber) { 
         return "Correct!" 
   }};
 
@@ -81,7 +81,7 @@ function App() {
     
     <input type="number" id="guess-number" onChange={(event) => setGuess(event.target.value)}/>
 
-    <SubmitButton text={"Submit your guess!"} color={'#F5D7FF'}/> 
+    <SubmitButton text={"Submit your guess!"} color={'#F5D7FF'} onClick={() => console.log(handleSubmit(guess,secretNumber))}/> 
 
     <p id="answer"></p>
 
