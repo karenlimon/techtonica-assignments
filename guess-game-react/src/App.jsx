@@ -28,7 +28,7 @@ function App() {
   const [listGuesses, setListGuesses] = useState('5');
   //variable for input/guess to capture the guess and set it to empty
   const [guess, setGuess] = useState();
-  console.log(guess) ////temporay for testing REMOVE at the end
+  console.log(guess); //temporay for testing REMOVE at the end
 
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
@@ -39,6 +39,15 @@ function App() {
     setDifficulty(selectedDifficulty);
     setSecretNumber(setRandomNum(min, max));
   };
+
+  function handleSubmit(guess, secretNumber) {
+    if (guess < secretNumber) {
+        return "The secret number is higher!"}
+    else if (guess > secretNumber) {
+        return "The secret number is lower!"}
+    else { 
+        return "Correct!" 
+  }};
 
   return (
     <>
