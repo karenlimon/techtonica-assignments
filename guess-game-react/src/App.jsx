@@ -30,7 +30,8 @@ function App() {
   const [guess, setGuess] = useState();
   console.log(guess); //temporay for testing REMOVE at the end
   //variable for message and sets it to empty string
-  const [message,setMessage] = useState(""); 
+  const [message,setMessage] = useState("");
+ 
 
   //add value=difficulty on the select below
   //use onChange to capture selection and grab the value of the selection
@@ -50,6 +51,10 @@ function App() {
     else if (guess == secretNumber) { 
         setMessage("Correct!") 
   }};
+
+  function handleTries() {
+    (setWrongGuesses(wrongGuesses => wrongGuesses + 1))
+  }
 
   return (
     <>
@@ -88,7 +93,7 @@ function App() {
     <p id="answer">{message}</p>
 
     
-    <p>Wrong guesses: <span id="wrong-guesses"></span></p>
+    <p id="wrong-guesses">Wrong guesses: {wrongGuesses}</p>
 
     <p>Guesses left: <span id="remaining-guesses"></span></p>
 
