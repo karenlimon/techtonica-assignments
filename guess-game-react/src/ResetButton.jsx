@@ -1,16 +1,17 @@
 //will set difficulty to easy, wrongGuess to 0, remainingGuesses to 5, listGuesses to [], message to ""
 
 export function ResetButton({setDifficulty,setWrongGuesses,setRemainingGuesses,setListGuesses,setMessage,text}) {
-
-    setDifficulty(difficulty => difficulty('easy'));
-    setWrongGuesses(wrongGuesses=>wrongGuesses(0));
-    setRemainingGuesses(remainingGuesses=>remainingGuesses('5'))
-    setListGuesses(listGuesses=>listGuesses([]))
-    setMessage(message=>message(""))
+    function handleReset() {
+        setDifficulty('easy');
+        setWrongGuesses(0);
+        setRemainingGuesses('5');
+        setListGuesses([]);
+        setMessage("");
+}
 
 return (
 
-     <button onClick={ResetButton}>{text}</button>
+     <button onClick={handleReset}>{text}</button>
 )
 
 
